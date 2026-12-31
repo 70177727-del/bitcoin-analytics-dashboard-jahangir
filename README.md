@@ -1,7 +1,7 @@
 # ₿ Bitcoin History Dashboard
 
 A professional data visualization dashboard for the Bitcoin History dataset, built for the **Exploratory Data Analysis** course.
-
+Author: Jahangir Hassan
 ---
 
 ## 📁 Project Structure
